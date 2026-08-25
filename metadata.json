@@ -1,0 +1,6 @@
+{
+  "name": "Photographer Portfolio — Aurelia Vance",
+  "description": "A modern, cinematic one-page portfolio for a professional photographer featuring dark moody gallery aesthetics, filterable portfolio with lightbox viewer, animated highlights, featured case studies, and seamless booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
